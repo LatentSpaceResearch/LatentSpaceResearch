@@ -1,6 +1,7 @@
-- 👋 Hi, I’m Taimour Ahmad
+-  Hi, I’m Taimour Ahmad
+-  I'm a freelance Research Engineer & Predoctoral Fellow @ Fatima Institute 4 Global AI Research
 -  I’m interested in Foundaional and Applied AI Research...
--  I’m currently learning ... Self Supervised Learning & Causality
+-  I’m currently learning ... Self Supervised Learning & Causal Reasoning
 -  I’m looking to collaborate on Foundation Models and their applications in healthcare
 -  How to reach me ... taimourahmadchaudry@gmail.com
 
